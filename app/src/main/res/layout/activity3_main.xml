@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@android:color/background_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crear una nova alarma"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/editHora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hora (0 - 23)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/editMinuts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Minuts (0 - 59)"
+            android:inputType="number"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/editMissatge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Missatge de l'alarma"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Repetir l'alarma els dies:"
+            android:layout_marginTop="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+            <CheckBox
+                android:id="@+id/dilluns"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dl" />
+
+            <CheckBox
+                android:id="@+id/dimarts"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dt" />
+
+            <CheckBox
+                android:id="@+id/dimecres"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dc" />
+
+            <CheckBox
+                android:id="@+id/dijous"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dj" />
+
+            <CheckBox
+                android:id="@+id/divendres"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dv" />
+
+            <CheckBox
+                android:id="@+id/dissabte"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ds" />
+
+            <CheckBox
+                android:id="@+id/diumenge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dg" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCrearAlarmaFinal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crear Alarma"
+            android:layout_marginTop="30dp" />
+    </LinearLayout>
+</ScrollView>
